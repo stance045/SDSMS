@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.local.json
+appsettings.*.Local.json
+logs/
+
+## Angular
+client/school-ms-web/node_modules/
+client/school-ms-web/dist/
+client/school-ms-web/.angular/
+
+## Docker
+.docker/
+
+## Environment
+.env
+*.env.local
+secrets/
+
+## OS
+.DS_Store
+Thumbs.db
